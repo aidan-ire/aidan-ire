@@ -17,7 +17,7 @@
 ### What I'm up to
 
 - Building an **image classifier** in PyTorch: a CNN on CIFAR-10, written and tuned run by run
-- Next up: a **network intrusion detection system** and a **network security scanner in Java**
+- Next up: a **network intrusion detection system**
 - Volunteer tutor at Maynooth's **Computer Science Centre**, helping other students get unstuck
 
 ### Featured work
@@ -25,25 +25,43 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h4><a href="https://github.com/aidan-ire/spam-filter">spam-filter</a></h4>
+      Naive Bayes written from scratch and tested on 5,574 real text messages. 99.3% accuracy on held-out data, with predictions that match scikit-learn exactly; smoothing tuned by cross-validation.
+      <br><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white" alt="scikit-learn">
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/aidan-ire/ssh-log-analyser">ssh-log-analyser</a></h4>
+      Reads Linux auth logs and flags brute-force attacks, password spraying and the one that matters most: a successful login straight after a run of failures.
+      <br><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/aidan-ire/huffman-compressor">huffman-compressor</a></h4>
+      Lossless file compressor in plain Java using canonical Huffman codes, with bit-level I/O, its own file format and tests for the awkward cases.
+      <br><br>
+      <img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white" alt="Java">
+    </td>
+    <td width="50%" valign="top">
       <h4><a href="https://github.com/aidan-ire/machine-learning">machine-learning</a></h4>
-      ML from first principles. Linear regression with hand-written gradient descent, logistic regression with ROC/AUC evaluation, and a character-level GPT-style transformer trained on the complete works of Shakespeare.
+      Linear regression with hand-written gradient descent, logistic regression with ROC/AUC evaluation, and a character-level GPT-style transformer trained on Shakespeare.
       <br><br>
       <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
       <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch">
-      <img src="https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white" alt="NumPy">
-      <img src="https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white" alt="Jupyter">
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/aidan-ire/cs-portfolio">cs-portfolio</a></h4>
-      My degree work, organised by topic: AVL trees, KMP string search and ElGamal encryption; processes, pipes, sockets and RMI; readers–writers concurrency; and a full-stack Express + SQLite music library.
-      <br><br>
-      <img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white" alt="Java">
-      <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black" alt="C">
-      <img src="https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white" alt="C++">
-      <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white" alt="Node.js">
     </td>
   </tr>
 </table>
+
+**More projects:**
+[music-library](https://github.com/aidan-ire/music-library) (full-stack Express + SQLite) ·
+[concurrency-problems](https://github.com/aidan-ire/concurrency-problems) (semaphores in Java and C) ·
+[client-server-networking](https://github.com/aidan-ire/client-server-networking) (sockets and RMI) ·
+[cpp-matrix-class](https://github.com/aidan-ire/cpp-matrix-class) (C++ operator overloading) ·
+[cs-portfolio](https://github.com/aidan-ire/cs-portfolio) (algorithms, OS and web coursework)
 
 ### Tools I use
 
