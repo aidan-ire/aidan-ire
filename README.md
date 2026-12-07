@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/aidan-hughes-821101326/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://orcid.org/0009-0005-0622-4990"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
 </p>
 
@@ -88,4 +89,4 @@
 
 ---
 
-<p align="center"><sub>Always happy to chat about ML, security or placements.</sub></p>
+<p align="center"><sub>Always happy to chat about ML, security or placements. Message me on <a href="https://www.linkedin.com/in/aidan-hughes-821101326/">LinkedIn</a>.</sub></p>
