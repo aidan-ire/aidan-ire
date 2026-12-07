@@ -16,7 +16,7 @@
 
 ### What I'm up to
 
-- Building an **image classifier** in PyTorch: a CNN on CIFAR-10, written and tuned run by run
+- Building an **image classifier** in PyTorch: a CNN on CIFAR-10, written and tuned run by run (in progress, private for now)
 - Next up: a **network intrusion detection system**
 - Volunteer tutor at Maynooth's **Computer Science Centre**, helping other students get unstuck
 
