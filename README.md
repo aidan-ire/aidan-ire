@@ -26,28 +26,6 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/aidan-ire/spam-filter">spam-filter</a></h4>
-      Naive Bayes written from scratch and tested on 5,574 real text messages. 99.3% accuracy on held-out data, with predictions that match scikit-learn exactly; smoothing tuned by cross-validation.
-      <br><br>
-      <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
-      <img src="https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white" alt="scikit-learn">
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/aidan-ire/ssh-log-analyser">ssh-log-analyser</a></h4>
-      Reads Linux auth logs and flags brute-force attacks, password spraying and the one that matters most: a successful login straight after a run of failures.
-      <br><br>
-      <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
-      <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux">
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/aidan-ire/huffman-compressor">huffman-compressor</a></h4>
-      Lossless file compressor in plain Java using canonical Huffman codes, with bit-level I/O, its own file format and tests for the awkward cases.
-      <br><br>
-      <img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white" alt="Java">
-    </td>
-    <td width="50%" valign="top">
       <h4><a href="https://github.com/aidan-ire/machine-learning">machine-learning</a></h4>
       Linear regression with hand-written gradient descent, logistic regression with ROC/AUC evaluation, and a character-level GPT-style transformer trained on Shakespeare.
       <br><br>
